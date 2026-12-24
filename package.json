@@ -1,7 +1,7 @@
 {
   "name": "machineshop-mcp",
-  "version": "1.0.0",
-  "description": "Official Model Context Protocol (MCP) server for MachineShop.Directory — search U.S. CNC machine shops, SAM.gov SBA set-aside suppliers (SDVOSB, WOSB, HUBZone, 8(a)), DLA PUBLOG RNCC 3/5 approved sources by FSC, and U.S. Census NAICS 332710 defense machining benchmarks.",
+  "version": "1.1.0",
+  "description": "Official Model Context Protocol (MCP) server for MachineShop.Directory \u2014 match U.S. CNC machine shops to a part spec, check RFQ readiness, look up shop profiles and backup sources, analyze approved vendor lists, DLA part/NSN lookup, SAM.gov SBA set-aside suppliers, DLA PUBLOG approved sources by FSC, and U.S. Census NAICS 332710 defense machining benchmarks.",
   "type": "module",
   "license": "MIT",
   "author": "Metiri Labs LLC <hello@machineshop.directory>",
