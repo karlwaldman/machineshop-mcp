@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.karlwaldman/machineshop-mcp",
+  "description": "U.S. CNC machine shop matcher, SAM.gov SBA set-asides, DLA PUBLOG approved sources & Census NAICS 332710 benchmarks.",
+  "repository": {
+    "url": "https://github.com/karlwaldman/machineshop-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "machineshop-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://machineshop.directory/api/mcp"
+    }
+  ]
+}

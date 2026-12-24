@@ -1,0 +1,53 @@
+{
+  "name": "machineshop-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for MachineShop.Directory — search U.S. CNC machine shops, SAM.gov SBA set-aside suppliers (SDVOSB, WOSB, HUBZone, 8(a)), DLA PUBLOG RNCC 3/5 approved sources by FSC, and U.S. Census NAICS 332710 defense machining benchmarks.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Metiri Labs LLC <hello@machineshop.directory>",
+  "homepage": "https://machineshop.directory/mcp",
+  "mcpName": "io.github.karlwaldman/machineshop-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/karlwaldman/machineshop-mcp.git"
+  },
+  "scripts": {
+    "start": "node bin/machineshop-mcp.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cnc",
+    "machine-shop",
+    "manufacturing",
+    "defense-sourcing",
+    "dla",
+    "publog",
+    "sam-gov",
+    "sdvosb",
+    "wosb",
+    "hubzone",
+    "aerospace",
+    "procurement",
+    "metiri-labs"
+  ],
+  "bin": {
+    "machineshop-mcp": "./bin/machineshop-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
